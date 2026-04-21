@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "id": "e5bdecaa-2516-4148-8176-64078735c75a",
+  "timestamp": "2026-04-21T13:00:33.398Z",
+  "files": [
+    {
+      "path": "src/index.css",
+      "conversations": [
+        {
+          "contributor_type": "ai",
+          "model": "anthropic/claude-opus-4-5-20251101",
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": -1
+            }
+          ],
+          "description": "Write: file creation/overwrite"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "taisun-agent",
+    "version": "2.10.1"
+  },
+  "metadata": {
+    "dev.taisun": {
+      "hook": "agent-trace-capture",
+      "tool_used": "Write"
+    }
+  }
+}
